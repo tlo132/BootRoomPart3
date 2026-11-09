@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Football boot logo">
+  <rect width="1200" height="1200" fill="#f2f2f2"/>
+  <circle cx="600" cy="600" r="480" fill="#3d3d3d"/>
+  <path d="M230 450 C310 380, 610 320, 735 380 C860 440, 916 505, 920 560 C886 530, 786 500, 708 512 C650 520, 560 550, 455 560 C356 570, 270 540, 230 450 Z" fill="#d3d3d3" opacity="0.8"/>
+  <path d="M280 575 L410 525 L515 512 L610 520 L740 545 L855 600 L945 650 L960 720 L938 782 L857 833 L694 856 L495 852 L355 830 L287 790 L264 705 Z" fill="#f3f3f3"/>
+  <path d="M346 635 L786 635" stroke="#696969" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  <path d="M372 668 L752 668" stroke="#696969" stroke-width="9" stroke-linecap="round" opacity="0.7"/>
+  <path d="M390 706 L730 706" stroke="#696969" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M412 742 L712 742" stroke="#696969" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <g fill="#2b2b2b">
+    <rect x="336" y="838" width="46" height="83"/>
+    <rect x="434" y="838" width="46" height="83"/>
+    <rect x="532" y="838" width="46" height="83"/>
+    <rect x="630" y="838" width="46" height="83"/>
+    <rect x="728" y="838" width="46" height="83"/>
+    <rect x="826" y="838" width="46" height="83"/>
+  </g>
+  <g fill="#2b2b2b">
+    <path d="M310 820 L360 834 L350 910 L290 900 Z"/>
+    <path d="M590 840 L640 860 L632 927 L570 915 Z"/>
+  </g>
+</svg>

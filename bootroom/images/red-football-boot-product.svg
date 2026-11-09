@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-label="Red football boot product shot">
+  <rect width="1400" height="1100" fill="#d4d4d4"/>
+  <ellipse cx="730" cy="780" rx="520" ry="220" fill="#b7b7b7" opacity="0.55"/>
+  <g>
+    <path d="M430 680 L430 620 L520 520 L690 500 L850 560 L960 610 L1060 680 L1125 740 L1080 860 L980 930 L650 930 L410 900 L308 840 L293 760 L320 720 Z" fill="#f8372c"/>
+    <path d="M490 575 L765 575 L960 640 L842 825 L520 845 L420 760 Z" fill="#ff4b45" opacity="0.75"/>
+    <g stroke="#f7a39f" stroke-width="10" stroke-linecap="round">
+      <path d="M484 575 L550 845"/>
+      <path d="M540 565 L605 845"/>
+      <path d="M598 565 L660 845"/>
+      <path d="M655 565 L722 845"/>
+      <path d="M712 565 L780 845"/>
+      <path d="M770 570 L840 845"/>
+      <path d="M828 575 L895 840"/>
+      <path d="M884 590 L945 815"/>
+    </g>
+    <g stroke="#c82017" stroke-width="8" stroke-linecap="round">
+      <path d="M448 642 L960 642"/>
+      <path d="M448 682 L960 682"/>
+      <path d="M448 722 L960 722"/>
+      <path d="M448 760 L960 760"/>
+      <path d="M448 800 L960 800"/>
+    </g>
+    <path d="M260 860 L1090 860 L1182 915 L292 915 Z" fill="#464646"/>
+    <g fill="#1d1d1d">
+      <rect x="350" y="900" width="46" height="95"/>
+      <rect x="430" y="900" width="46" height="95"/>
+      <rect x="510" y="900" width="46" height="95"/>
+      <rect x="590" y="900" width="46" height="95"/>
+      <rect x="670" y="900" width="46" height="95"/>
+      <rect x="750" y="900" width="46" height="95"/>
+      <rect x="830" y="900" width="46" height="95"/>
+      <rect x="910" y="900" width="46" height="95"/>
+      <rect x="990" y="900" width="46" height="95"/>
+      <rect x="1070" y="900" width="46" height="95"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="0 0 1400 1200" role="img" aria-label="Football kit set with jersey, shorts, bag and socks">
+  <rect width="1400" height="1200" fill="#f1f1f1"/>
+  <g>
+    <path d="M430 160 L490 90 L920 90 L980 160 L1045 1050 L350 1050 Z" fill="#c2e1eb"/>
+    <path d="M420 110 L510 110 L460 190 L420 110 Z" fill="#4c528d"/>
+    <path d="M900 110 L990 110 L1010 190 L950 190 Z" fill="#4c528d"/>
+    <g fill="#3a4a8f">
+      <rect x="465" y="180" width="48" height="720"/>
+      <rect x="540" y="180" width="48" height="720"/>
+      <rect x="615" y="180" width="48" height="720"/>
+      <rect x="690" y="180" width="48" height="720"/>
+      <rect x="765" y="180" width="48" height="720"/>
+      <rect x="840" y="180" width="48" height="720"/>
+      <rect x="915" y="180" width="48" height="720"/>
+    </g>
+    <path d="M280 1040 L1110 1040 L1175 1240 L210 1240 Z" fill="#c2e1eb"/>
+    <g fill="#3a4a8f">
+      <rect x="275" y="1040" width="120" height="220"/>
+      <rect x="480" y="1040" width="120" height="220"/>
+      <rect x="685" y="1040" width="120" height="220"/>
+      <rect x="890" y="1040" width="120" height="220"/>
+    </g>
+    <g fill="#2d52bf">
+      <rect x="350" y="1200" width="110" height="280" rx="10"/>
+      <rect x="600" y="1200" width="110" height="280" rx="10"/>
+      <rect x="850" y="1200" width="110" height="280" rx="10"/>
+      <rect x="1050" y="1200" width="110" height="280" rx="10"/>
+    </g>
+    <path d="M90 360 L250 245 L380 245 L430 960 L120 960 Z" fill="#3d8d4d"/>
+    <path d="M1160 250 L1290 250 L1370 560 L1262 950 L1160 950 Z" fill="#6f684b"/>
+    <g opacity="0.2" fill="#9f9c8c">
+      <path d="M1170 300 L1310 300 L1340 560 L1245 900 L1170 900 Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+# Boot Room robots.txt
+User-agent: *
+Allow: /
+Disallow: /data/
+
+Sitemap: https://your-username.github.io/bootroom/sitemap.xml

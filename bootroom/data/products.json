@@ -1,0 +1,8 @@
+[
+  { "id": "striker-fg", "name": "Striker FG boot", "category": "Boots", "sizes": "UK 3 to 12", "price": 899, "stock": 14 },
+  { "id": "turf-pro", "name": "Turf Pro boot", "category": "Boots", "sizes": "UK 3 to 12", "price": 749, "stock": 9 },
+  { "id": "club-home-kit", "name": "Club home kit", "category": "Team kits", "sizes": "S to XXL", "price": 450, "stock": 30 },
+  { "id": "junior-kit", "name": "Junior kit", "category": "Team kits", "sizes": "Ages 6 to 14", "price": 320, "stock": 22 },
+  { "id": "match-ball", "name": "Match ball", "category": "Balls", "sizes": "Size 5", "price": 380, "stock": 18 },
+  { "id": "training-ball", "name": "Training ball", "category": "Balls", "sizes": "Size 3, 4, 5", "price": 180, "stock": 40 }
+]

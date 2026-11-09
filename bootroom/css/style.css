@@ -1,0 +1,606 @@
+/* Boot Room - stylesheet
+   Part 2: reset, layout, responsive rules.
+   Part 3: hover/focus states, animations, products controls, tabs, accordion,
+   gallery and lightbox, map, form error styles. */
+
+/* Colours live in one place so the palette can be changed quickly */
+:root {
+  --grass: #1d3d2a;
+  --grass-dark: #12281b;
+  --chalk: #f7f6f0;
+  --signal: #f2b705;
+  --ink: #111;
+  --grey: #f3f3f3;
+  --line: #ddd;
+  --error: #b00020;
+  --ok: #1b6e3a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  line-height: 1.5;
+  color: var(--ink);
+  background: #fff;
+}
+
+h1, h2, h3 {
+  margin: 0 0 0.75rem;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.2rem; }
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--grass);
+}
+
+a:hover {
+  color: var(--grass-dark);
+  text-decoration-thickness: 2px;
+}
+
+/* One focus style for everything you can tab to */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--signal);
+  outline-offset: 2px;
+}
+
+/* Skip link, only shows when it has keyboard focus */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--grass);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  z-index: 20;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: var(--grey);
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  display: inline-block;
+  text-decoration: none;
+  line-height: 0;
+}
+
+.logo img {
+  display: block;
+  max-width: 160px;
+  height: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+nav a:hover,
+nav a.current {
+  border-bottom-color: var(--signal);
+}
+
+main {
+  padding: 1.5rem 1.25rem;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.hero img,
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  padding: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+.side-box {
+  background: var(--grey);
+  border: 1px solid var(--line);
+  padding: 1rem;
+  align-self: start;
+}
+
+main h2 {
+  margin-top: 2rem;
+}
+
+.button,
+button {
+  display: inline-block;
+  background: var(--grass);
+  color: #fff;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.button:hover,
+button:hover {
+  background: var(--grass-dark);
+  color: #fff;
+}
+
+.button:active,
+button:active {
+  transform: scale(0.97);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+th {
+  background: var(--grey);
+}
+
+tbody tr:hover {
+  background: var(--chalk);
+}
+
+form {
+  max-width: 35rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 0.75rem 0 0.25rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #999;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--grass);
+}
+
+footer {
+  background: var(--grey);
+  border-top: 1px solid var(--line);
+  padding: 1rem 1.25rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- Part 3: animations ---------- */
+
+/* Hero text slides in when the page loads */
+.hero > div {
+  animation: slide-in 0.8s ease both;
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(-2rem); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* main.js adds .reveal to things below the fold, then .visible when scrolled to */
+.reveal {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* People who ask their device for less motion get none of this */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Part 3: product controls ---------- */
+
+.product-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 1rem;
+  max-width: none;
+  margin-bottom: 1rem;
+}
+
+.product-controls label {
+  margin-top: 0;
+}
+
+.result-count {
+  font-weight: bold;
+}
+
+.no-results {
+  padding: 1rem;
+  background: var(--chalk);
+  border-left: 4px solid var(--signal);
+}
+
+/* ---------- Part 3: tabs ---------- */
+
+.tab-list {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 3px solid var(--grass);
+}
+
+.tab-list button {
+  background: var(--grey);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-bottom: none;
+}
+
+.tab-list button:hover {
+  background: var(--chalk);
+  color: var(--ink);
+}
+
+.tab-list button[aria-selected="true"] {
+  background: var(--grass);
+  color: #fff;
+}
+
+.tab-panel {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-top: none;
+  animation: fade 0.3s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ---------- Part 3: accordion ---------- */
+
+.accordion {
+  max-width: 45rem;
+  margin-bottom: 2rem;
+}
+
+.accordion h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.accordion-button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  background: var(--grey);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-top: none;
+  font-weight: bold;
+}
+
+.accordion h3:first-child .accordion-button {
+  border-top: 1px solid var(--line);
+}
+
+.accordion-button:hover,
+.accordion-button[aria-expanded="true"] {
+  background: var(--chalk);
+  color: var(--ink);
+}
+
+/* The plus turns into a minus when the panel is open */
+.accordion-button::after {
+  content: "+";
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.accordion-button[aria-expanded="true"]::after {
+  content: "\2212";
+}
+
+.accordion-panel {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-top: none;
+  animation: fade 0.3s ease;
+}
+
+.accordion-panel p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Part 3: gallery and lightbox ---------- */
+
+.gallery {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.gallery a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery a:hover img,
+.gallery a:focus-visible img {
+  transform: scale(1.08);
+}
+
+.lightbox {
+  border: none;
+  padding: 1rem;
+  max-width: 90vw;
+  background: #fff;
+  text-align: center;
+}
+
+.lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.lightbox img {
+  display: block;
+  margin: 0 auto 0.5rem;
+  max-width: 100%;
+  max-height: 65vh;
+  height: auto;
+}
+
+.lightbox figure {
+  margin: 0;
+}
+
+.lightbox-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+/* ---------- Part 3: forms, errors and results ---------- */
+
+.hint {
+  font-size: 0.85rem;
+  color: #444;
+  margin: 0.25rem 0 0;
+}
+
+.error-message {
+  color: var(--error);
+  font-size: 0.9rem;
+  margin: 0.2rem 0 0;
+  min-height: 1rem;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border: 2px solid var(--error);
+}
+
+.form-status {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-left: 4px solid var(--ok);
+  background: var(--chalk);
+}
+
+.form-status.problem {
+  border-left-color: var(--error);
+}
+
+.form-status h2,
+.form-status h3 {
+  font-size: 1.2rem;
+}
+
+.form-status table {
+  margin-bottom: 1rem;
+}
+
+.email-preview {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 0.75rem;
+  white-space: pre-wrap;
+  font-family: "Courier New", monospace;
+  font-size: 0.9rem;
+}
+
+/* ---------- Part 3: map ---------- */
+
+#map {
+  height: 320px;
+  margin: 1rem 0 2rem;
+  border: 1px solid var(--line);
+  background: var(--grey);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero,
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .product-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .tab-list {
+    flex-direction: column;
+  }
+
+  table, thead, tbody, tr, th, td {
+    display: block;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tr {
+    border-bottom: 1px solid var(--line);
+    padding: 0.5rem 0;
+  }
+
+  td {
+    border-bottom: none;
+    padding: 0.35rem 0.75rem;
+  }
+
+  /* The header row is hidden on phones so each cell shows its own label */
+  td[data-label]::before {
+    content: attr(data-label) ": ";
+    font-weight: bold;
+  }
+
+  .button,
+  button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .accordion-button {
+    text-align: left;
+  }
+}
